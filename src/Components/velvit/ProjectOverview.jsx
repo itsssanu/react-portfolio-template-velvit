@@ -2,13 +2,13 @@ import { useEffect } from "react";
 import { useParams, Link, useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import Navbar from "../velvit/Navbar";
-import { projects } from "../velvit/projects";
+import { Projects } from "../velvit/Projects";
 
 export default function ProjectOverview() {
     const { title } = useParams();
     const navigate = useNavigate();
 
-    const project = projects.find((p) => p.slug === title);
+    const project = Projects.find((p) => p.slug === title);
 
     useEffect(() => {
         window.scrollTo(0, 0);

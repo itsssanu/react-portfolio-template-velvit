@@ -2,7 +2,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { GithubIcon } from "../ui/BrandIcons";
-import { PROJECTS } from "./Projects";
+import { Projects } from "./Projects";
 
 import w1 from "../../assets/work-1.jpg";
 import w2 from "../../assets/work-2.jpg";
@@ -180,9 +180,9 @@ export default function Works() {
           </p>
         </motion.div>
 
-        {/* PROJECTS */}
+        {/* Projects */}
         <div className="space-y-32">
-          {PROJECTS.map((p, i) => (
+          {Projects.map((p, i) => (
             <Project key={p.title} project={p} index={i} />
           ))}
         </div>
