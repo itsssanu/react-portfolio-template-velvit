@@ -9,8 +9,6 @@ import w2 from "../../assets/work-2.jpg";
 import w3 from "../../assets/work-3.jpg";
 import w4 from "../../assets/work-4.jpg";
 
-
-
 function Project({ project, index }) {
   const ref = useRef(null);
 

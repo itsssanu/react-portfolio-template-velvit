@@ -95,6 +95,7 @@ function Field({ name, icon: Icon, label, type = "text", value, onChange, multil
 }
 
 export default function Footer() {
+  // add your ID from Formspree to the .env file as VITE_FORMSPREE_ID
   const [state, handleSubmit] = useForm(import.meta.env.VITE_FORMSPREE_ID);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
