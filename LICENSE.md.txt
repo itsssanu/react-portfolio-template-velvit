@@ -1,0 +1,104 @@
+# Commercial License Agreement
+
+**Product:** Velvit — React Developer Portfolio Template  
+**Author:** itsssanu  
+**Effective Date:** Upon purchase
+
+---
+
+## 1. Grant of License
+
+By purchasing this template, you are granted a **non-exclusive, non-transferable, worldwide license** to use the Velvit React Portfolio Template (the "Product") subject to the terms below.
+
+---
+
+## 2. Personal Use ✅
+
+Under this license, you **MAY**:
+
+- Use the template to build **one (1) personal portfolio website** for yourself
+- Modify, customize, and adapt the code to suit your own needs
+- Deploy your customized portfolio on any hosting platform (Vercel, Netlify, GitHub Pages, etc.)
+- Use the template for non-commercial, personal showcase purposes
+
+---
+
+## 3. Commercial Use ✅
+
+Under this license, you **MAY**:
+
+- Use the template to build a portfolio for **one (1) paid client project**
+- Modify and rebrand the template as part of a client deliverable
+- Deploy the portfolio for a business or commercial entity
+
+> **Note:** Each additional client requires a separate license purchase.
+
+---
+
+## 4. Restrictions ❌
+
+Under this license, you **MAY NOT**:
+
+- **Resell, redistribute, or sub-license** the original template or any substantially similar version of it — paid or free
+- Upload the template (original or modified) to any marketplace, template site, or code repository in a way that allows others to download it (e.g., a public GitHub repo with the full source)
+- Use the template to create a **competing template product**
+- Transfer this license to another person or organization
+- Claim authorship or original creation of the template design/code
+
+---
+
+## 5. Attribution
+
+Attribution to the original author is **not required** but is appreciated.
+
+---
+
+## 6. Number of Licenses
+
+| Use Case | Licenses Required |
+|---|---|
+| Personal portfolio (yourself) | 1 license |
+| One client project | 1 license |
+| Multiple clients | 1 license per client |
+| Internal company use | 1 license |
+| Template resale / redistribution | Not permitted |
+
+---
+
+## 7. Intellectual Property
+
+All rights, title, and interest in and to the Product — including all intellectual property rights — remain exclusively with the author (**itsssanu**). This license does not transfer ownership of the Product.
+
+---
+
+## 8. No Warranty
+
+The Product is provided **"as is"** without warranty of any kind, express or implied. The author makes no guarantees regarding the fitness of the Product for a particular purpose.
+
+---
+
+## 9. Limitation of Liability
+
+In no event shall the author be liable for any indirect, incidental, special, or consequential damages arising from the use or inability to use the Product.
+
+---
+
+## 10. Refund Policy
+
+Due to the digital nature of this product, **refunds are not available** once the files have been downloaded.
+
+---
+
+## 11. Governing Law
+
+This agreement is governed by the laws of India. Any disputes arising from this license shall be subject to the jurisdiction of courts in Tamil Nadu, India.
+
+---
+
+## 12. Contact
+
+For licensing questions or multi-license inquiries, contact the author via the Gumroad product page.
+
+---
+
+*By downloading and using this template, you agree to be bound by the terms of this license.*
