@@ -75,7 +75,7 @@ export default function Hero() {
           </span>
           <span className="font-display block italic text-foreground-92">
             <Word delay={0.35}>shaping</Word>
-            <Word delay={0.45}>digital</Word>
+            <Word delay={0.45}>web</Word>
             <Word delay={0.55}>stories.</Word>
           </span>
         </h1>

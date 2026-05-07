@@ -4,11 +4,11 @@ import portrait from "../../assets/about-portrait.jpg";
 
 const SKILLS = [
   { name: "UI/UX Design", value: 95 },
-  { name: "Brand Identity", value: 80 },
-  { name: "Web Design", value: 96 },
+  { name: "Web Development", value: 85 },
+  { name: "Web Design", value: 90 },
   { name: "Figma", value: 94 },
-  { name: "Motion Design", value: 60 },
-  { name: "Creative Direction", value: 79 },
+  { name: "React", value: 90 },
+  { name: "Creative Direction", value: 65 },
 ];
 
 function SkillBar({ skill, i }) {
