@@ -79,7 +79,7 @@ function Row({ service, index, open, onToggle }) {
         <motion.h3
           animate={{ x: open ? 6 : 0 }}
           transition={{ duration: 0.3 }}
-          className="font-display flex-1 text-4xl leading-none tracking-[-0.03em] sm:text-4xl"
+          className="font-display flex-1 text-lg leading-none tracking-[-0.03em] sm:text-4xl"
         >
           {service.title}
           <motion.div
